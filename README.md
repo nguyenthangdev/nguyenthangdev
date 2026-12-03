@@ -7,7 +7,7 @@
 </p>
 
 <h1 align="center">Thang Nguyen</h1>
-<p align="center"><i>Software developer</i></p>
+<p align="center"><i>Software Developer</i></p>
 <br />
 
 - 🌱 Currently working on **Software Development**
