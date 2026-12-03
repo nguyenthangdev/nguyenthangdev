@@ -11,6 +11,7 @@
 <br />
 
 - 🌱 Currently working on **Full-Stack Development**
+- 🎓 Studied **Computer Science** at **VNU University of Science**
 - 👯 Looking to collaborate on **open-source projects**
 - 💬 Ask me about anything — always happy to help
 - ⚡ Fun fact: I love building things that make a difference
