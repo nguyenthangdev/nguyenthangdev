@@ -7,10 +7,10 @@
 </p>
 
 <h1 align="center">Thang Nguyen</h1>
-<p align="center"><i>Full-stack developer</i></p>
+<p align="center"><i>Software developer</i></p>
 <br />
 
-- 🌱 Currently working on **Full-Stack Development**
+- 🌱 Currently working on **Software Development**
 - 🎓 Studied **Computer Science** at **VNU University of Science**
 - 👯 Looking to collaborate on **open-source projects**
 - 💬 Ask me about anything — always happy to help
